@@ -1,0 +1,20 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect Modulus Cloud",
+        "description": "Enter your Modulus Cloud URL and account session token.",
+        "data": {
+          "base_url": "Cloud URL",
+          "token": "Account session token"
+        }
+      }
+    },
+    "error": {
+      "invalid_connection": "Enter a valid HTTP URL and session token."
+    },
+    "abort": {
+      "already_configured": "This Modulus Cloud host is already configured."
+    }
+  }
+}

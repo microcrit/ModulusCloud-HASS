@@ -1,0 +1,10 @@
+{
+  "domain": "modulus_cloud",
+  "name": "Modulus Cloud",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://modulus.hellings.cc",
+  "iot_class": "cloud_polling",
+  "requirements": [],
+  "version": "1.0.0"
+}
